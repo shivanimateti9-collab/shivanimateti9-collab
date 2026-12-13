@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**shivanimateti9-collab/shivanimateti9-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Shivani! 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech student specializing in Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently learning Python programming.
+
+🌱 Interested in Artificial Intelligence, Machine Learning and Data Science.
+
+Skills
+
+- Python (Beginner)
+- Google Colab
+- GitHub
+
+Projects
+
+- Student Marks Calculator: A Python project that calculates total marks, average and grade.
+
+Goals
+
+- Improve my Python programming skills.
+- Learn Machine Learning.
+- Build more practical projects.
+
+Thank you for visiting my profile!
